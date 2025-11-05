@@ -1,0 +1,25 @@
+{
+  "canciones": [
+    {
+      "id": 1,
+      "titulo": "Umi",
+      "artista": "Rojuu",
+      "duracion": "2:40",
+      "imagen": "https://images.genius.com/54de6a3b7dcafbb2b690c7e4eee6b2fd.1000x1000x1.png"
+    },
+    {
+      "id": 2,
+      "titulo": "Elephant 2",
+      "artista": "Rojuu",
+      "duracion": "3:15",
+      "imagen": "https://i.scdn.co/image/ab67616d0000b2733c816d77cd559b0d1b8e2cb9"
+    },
+    {
+      "id": 3,
+      "titulo": "Nezuko",
+      "artista": "Rojuu",
+      "duracion": "2:50",
+      "imagen": "https://sonidomuchacho.com/wp-content/uploads/2021/12/rojuu_nezuko_portada_web-scaled.jpeg"
+    }
+  ]
+}
